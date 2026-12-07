@@ -40,6 +40,7 @@ Gem::Specification.new do |spec|
   spec.requirements << "jar 'com.squareup.wire:wire-runtime', '6.4.5'"               # CVE-2026-45799
   spec.requirements << "jar 'com.squareup.wire:wire-runtime-jvm', '6.4.5'"           # CVE-2026-45799
   spec.requirements << "jar 'org.apache.kafka:kafka-clients', '3.9.2'"               # CVE-2026-35554
+  spec.requirements << "jar 'org.xerial.snappy:snappy-java', '1.1.10.9'"             # CVE-2026-93451
   spec.requirements << "jar 'com.fasterxml.jackson.core:jackson-databind', '2.21.7'" # CVE-2026-68497
   # Pin lz4-java to a specific version that fixes the following CVEs:
   # CVE-2026-59949, CVE-2026-106451, CVE-2026-106450,
