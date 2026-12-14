@@ -42,6 +42,8 @@ Gem::Specification.new do |spec|
   spec.requirements << "jar 'org.apache.kafka:kafka-clients', '3.9.2'"               # CVE-2026-35554
   spec.requirements << "jar 'org.xerial.snappy:snappy-java', '1.1.10.9'"             # CVE-2026-93451
   spec.requirements << "jar 'com.fasterxml.jackson.core:jackson-databind', '2.21.7'" # CVE-2026-68497
+  spec.requirements << "jar 'com.google.guava:guava', '33.7.2-jre'"                  # CVE-2026-102554
+
   # Pin lz4-java to a specific version that fixes the following CVEs:
   # CVE-2026-59949, CVE-2026-106451, CVE-2026-106450,
   # CVE-2026-106452,CVE-2026-106453, CVE-2026-106449
