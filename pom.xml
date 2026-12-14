@@ -69,6 +69,11 @@
         <artifactId>jackson-databind</artifactId>
         <version>2.21.7</version>
       </dependency>
+      <dependency>
+        <groupId>com.google.guava</groupId>
+        <artifactId>guava</artifactId>
+        <version>33.7.2-jre</version>
+      </dependency>
       <!-- Pin lz4-java to a specific version that fixes the following CVEs:
       CVE-2026-59949, CVE-2026-106451, CVE-2026-106450,
       CVE-2026-106452,CVE-2026-106453, CVE-2026-106449
