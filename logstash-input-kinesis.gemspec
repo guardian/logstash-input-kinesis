@@ -39,7 +39,7 @@ Gem::Specification.new do |spec|
   spec.requirements << "jar 'io.netty:netty-handler', '4.1.137.Final'"               # CVE-2026-44249, CVE-2026-45416, CVE-2026-50010
   spec.requirements << "jar 'com.squareup.wire:wire-runtime', '6.4.5'"               # CVE-2026-45799
   spec.requirements << "jar 'com.squareup.wire:wire-runtime-jvm', '6.4.5'"           # CVE-2026-45799
-  spec.requirements << "jar 'org.apache.kafka:kafka-clients', '3.9.2'"               # CVE-2026-35554
+  spec.requirements << "jar 'org.apache.kafka:kafka-clients', '4.2.2'"               # CVE-2026-35554, CVE-2026-111108, CVE-2026-111115
   spec.requirements << "jar 'org.xerial.snappy:snappy-java', '1.1.10.9'"             # CVE-2026-93451
   spec.requirements << "jar 'com.fasterxml.jackson.core:jackson-databind', '2.21.7'" # CVE-2026-68497
   spec.requirements << "jar 'com.google.guava:guava', '33.7.2-jre'"                  # CVE-2026-102554
